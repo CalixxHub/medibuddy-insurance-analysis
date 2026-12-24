@@ -38,7 +38,6 @@ medibuddy-insurance-analysis/
 ├── medi_buddy_predictor.py
 ├── best_medi_buddy_pipeline_model.pkl
 ├── MediBuddy_Final_Feature_Importance.xlsx
-├── MediBuddy_Feature_Importance.xlsx
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -87,8 +86,7 @@ Feature importance represents model reliance and does not establish causation.
 ### 1. Clone the repository
 
 ```bash
-git clone (https://github.com/CalixxHub/medibuddy-insurance-analysis)
-```
+git clone https://github.com/CalixxHub/medibuddy-insurance-analysis.git```
 
 ### 2. Navigate to the project directory
 
